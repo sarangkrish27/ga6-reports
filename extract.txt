@@ -1,0 +1,8 @@
+Reproduction instructions:
+1. Sign in to GA6 using your own authorized student account and wait until the chart opens.
+2. Open the chart using its visible link. Read the displayed assignment ID and date labels.
+3. Hover over each data point or sweep the chart horizontally until the exact revenue tooltip appears.
+4. Record only displayed whole-dollar revenues paired with their date code. Do not estimate from pixels.
+5. Have the AI reconstruct the mapping from these observations. Reject missing dates, conflicting values, or numbers not present in the observations.
+6. Write report.json with assignment and values. Put report.json, README.md and extract.txt in one commit.
+7. Submit the public commit permalink to report.json during the open window.
