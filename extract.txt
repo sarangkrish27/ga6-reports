@@ -1,0 +1,11 @@
+Extraction procedure:
+1. Open the assigned daily revenue chart using your own authorized assignment link.
+2. Read the assignment ID displayed above the chart.
+3. Set Date range (zoom) to D01–D04.
+4. Click each date button in order, then read the exact revenue digits shown next to its date code and USD.
+5. Repeat for the D05–D08 and D09–D12 ranges.
+6. Transcribe each displayed number as a whole-dollar integer. Do not estimate from axis labels or point positions.
+7. Verify all 12 date codes occur exactly once and write the assignment ID and values to report.json.
+8. Commit report.json, README.md, and extract.txt together and obtain the full-commit-ID permalink for report.json.
+
+The values were read visually from the exact revenue images after selecting every date.
